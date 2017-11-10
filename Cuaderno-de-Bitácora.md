@@ -3,10 +3,12 @@
 ## Reunión 10/11/17
 
 Objetivos:
-  - Hablar de Travis CI
-  - Hablar de plugins
-  - Hablar de Branches (insights-\>network) y Forks de GitHub
-  - Implementar un (o varios) ...plugins ...en forks\!
+- Hablar de Travis CI
+- Hablar de plugins
+- Hablar de Branches (insights-\>network) y Forks de GitHub
+- Implementar un (o varios) ...plugins ...en forks\! Específicamente, se piensa en:
+  - Que los más nuevos implementen un toy/fake robot a modo didáctico.
+  - Implementar robot simulado con visualización, como se propone en https://github.com/asrob-uc3m/robotDevastation-robots/issues/36
 
 Logros:
   - Migrar Actas de wiki vieja a [Cuaderno de Bitácora](https://github.com/asrob-uc3m/robotDevastation/wiki/Cuaderno-de-Bitácora) de Github.
