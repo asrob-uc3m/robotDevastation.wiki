@@ -7,6 +7,7 @@ Objetivos:
   - Hablar de plugins
   - Hablar de Branches (insights-\>network) y Forks de GitHub
   - Implementar un (o varios) ...plugins ...en forks\!
+
 Logros:
   - Migrar Actas de wiki vieja a [Cuaderno de Bitácora](https://github.com/asrob-uc3m/robotDevastation/wiki/Cuaderno-de-Bitácora) de Github.
 
