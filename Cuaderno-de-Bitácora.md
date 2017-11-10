@@ -6,7 +6,7 @@ Objetivos:
 
   - Hablar de Travis CI
   - Hablar de plugins
-  - Hablar de Branches (insigts-\>network) y Forks de GitHub
+  - Hablar de Branches (insights-\>network) y Forks de GitHub
   - Implementar un (o varios) ...plugins ...en forks\!
 
 ## Reunión 03/11/17
