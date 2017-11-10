@@ -10,6 +10,7 @@ Objetivos:
 
 Logros:
   - Migrar Actas de wiki vieja a [Cuaderno de Bitácora](https://github.com/asrob-uc3m/robotDevastation/wiki/Cuaderno-de-Bitácora) de Github.
+  - Se siguió con la migración de http://asrob.uc3m.es/index.php/Tutoriales a https://github.com/asrob-uc3m/tutoriales (y una buena reestructuración de la misma).
 
 ## Reunión 03/11/17
 
