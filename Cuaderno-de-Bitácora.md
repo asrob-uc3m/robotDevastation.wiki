@@ -1,7 +1,4 @@
-# Actas de rEuNioNeS de Robot Devastation
-
-(Para saber de qué va esto ver [issue
-\#53](https://github.com/asrob-uc3m/actas/issues/53))
+# 2017
 
 ## Reunión 10/11/17
 
