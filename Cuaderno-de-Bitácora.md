@@ -1,5 +1,12 @@
 # 2017
 
+## Reunión 17/11/17
+
+Revisando las siguientes issues:
+- Se propuso una plantilla para las copyright notices: https://github.com/asrob-uc3m/robotDevastation/issues/99
+- Algunas observaciones sobre C++11 y YARP: https://github.com/asrob-uc3m/robotDevastation/issues/109
+- (nueva issue) convertir manuales a PDF y distribuirlos junto con los binarios del juego: https://github.com/asrob-uc3m/robotDevastation/issues/112
+
 ## Reunión 10/11/17
 
 Objetivos:
