@@ -6,6 +6,8 @@ Revisando las siguientes issues:
 - Se propuso una plantilla para las copyright notices: https://github.com/asrob-uc3m/robotDevastation/issues/99
 - Algunas observaciones sobre C++11 y YARP: https://github.com/asrob-uc3m/robotDevastation/issues/109
 - (nueva issue) convertir manuales a PDF y distribuirlos junto con los binarios del juego: https://github.com/asrob-uc3m/robotDevastation/issues/112
+- Uniformización de `labels` de `issues` en https://github.com/asrob-uc3m/robotDevastation/labels
+- Primeros pasos hacia un simulador para RD, https://github.com/asrob-uc3m/robotDevastation-robots/issues/36
 
 ## Reunión 10/11/17
 
