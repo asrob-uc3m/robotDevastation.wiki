@@ -6,6 +6,7 @@
 - Se eliminaron antiguos proyectos de repositorios individuales, quedándonos solo con el [proyecto a nivel organización](https://github.com/orgs/asrob-uc3m/projects/1).
 - Se mejoró el user-manual en cuanto a [estructura](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/2) y [contenidos que se habían perdido](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/4).
 - Se jugó con robots comerciales que se quieren incorporar al proyecto.
+- Se mejoró la organización a nivel de namespace de las [pruebas unitarias](https://github.com/asrob-uc3m/robotDevastation/issues/116).
 
 ## Reunión 17/11/2017
 
