@@ -1,6 +1,6 @@
 # 2017
 
-## Reunión 17/11/17
+## Reunión 17/11/2017
 
 Revisando las siguientes issues:
 - Se propuso una plantilla para las copyright notices: https://github.com/asrob-uc3m/robotDevastation/issues/99
@@ -9,7 +9,7 @@ Revisando las siguientes issues:
 - Uniformización de `labels` de `issues` en https://github.com/asrob-uc3m/robotDevastation/labels
 - Primeros pasos hacia un simulador para RD, https://github.com/asrob-uc3m/robotDevastation-robots/issues/36
 
-## Reunión 10/11/17
+## Reunión 10/11/2017
 
 Objetivos:
 - Hablar de Travis CI
@@ -24,7 +24,7 @@ Logros:
   - Se actualizó la nueva web, vía https://github.com/asrob-uc3m/asrob-uc3m.github.io/commit/fe92062299e10a92050fda2741d8cf8d09af6ed1
   - Se siguió con la migración de http://asrob.uc3m.es/index.php/Tutoriales a https://github.com/asrob-uc3m/tutoriales (y una buena reestructuración de la misma).
 
-## Reunión 03/11/17
+## Reunión 03/11/2017
 
 Conseguimos lanzar el juego en Windows, sin cámara. Seguimos los pasos
 del user-manual para descargar e instalar los binarios, configurando el
