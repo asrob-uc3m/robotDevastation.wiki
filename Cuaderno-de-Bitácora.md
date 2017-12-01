@@ -1,6 +1,6 @@
 # 2017
 
-## Reunión 1/12/2017
+## Reunión 01/12/2017
 
 - Se creó AUTHORS.md  y pusieron notas de copyright [aquí](https://github.com/asrob-uc3m/robotDevastation/pull/117) cerrando el tema pendiente de [licencias](https://github.com/asrob-uc3m/robotDevastation/issues/99).
 - Se eliminaron antiguos proyectos de repositorios individuales, quedándonos solo con el [proyecto a nivel organización](https://github.com/orgs/asrob-uc3m/projects/1).
