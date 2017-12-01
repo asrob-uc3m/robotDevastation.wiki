@@ -1,5 +1,11 @@
 # 2017
 
+## Reunión 1/12/2017
+
+- Se eliminaron antiguos proyectos de repositorios individuales, quedándonos solo con el [proyecto a nivel organización](https://github.com/orgs/asrob-uc3m/projects/1)
+- Se mejoró el user-manual en cuanto a [estructura](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/2) y [contenidos que se habían perdido](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/4).
+- 
+
 ## Reunión 17/11/2017
 
 Revisando las siguientes issues:
