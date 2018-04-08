@@ -2,7 +2,7 @@
 
 ## 2018/04
 
-- Mejoras en la base de código de robotDevastation, eliminando warnings al arranque.
+- Mejoras en la base de código de robotDevastation, eliminando warnings confusos al arranque.
 
 ## 2018/01-03
 
