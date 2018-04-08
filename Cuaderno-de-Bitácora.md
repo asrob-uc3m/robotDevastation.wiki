@@ -1,3 +1,14 @@
+# 2018
+
+## 2018/04
+
+- Mejoras en la base de código de robotDevastation, eliminando warnings al arranque.
+
+## 2018/01-03
+
+- Resucitado `rdSim` por completo, incluyendo detección de QRs en entorno simulado. Probado con drivers NVIDIA correctamente instalados sobre Ubuntu.
+- Separación de repositorios, separando software de robots a asrob-uc3m/yarp-devices para visibilidad y mantenimiento.
+
 # 2017
 
 ## Reunión 01/12/2017
