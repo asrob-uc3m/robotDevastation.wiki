@@ -1,8 +1,13 @@
 # 2018
 
-## 2018/04
+## 2018/04/13
 
-- Mejoras en la base de código de robotDevastation, eliminando warnings confusos al arranque.
+- Arreglado https://github.com/asrob-uc3m/yarp-devices/issues/7 "Some devices are broken"
+- Arreglado https://github.com/asrob-uc3m/yarp-devices/issues/2 "CMake find_package for certain devices: libserial, wiringpi..."
+
+## 2018/04/06
+
+- Mejoras en la base de código de robotDevastation, eliminando ciertos warnings confusos al arranque (https://github.com/asrob-uc3m/robotDevastation/issues/127).
 
 ## 2018/01-03
 
