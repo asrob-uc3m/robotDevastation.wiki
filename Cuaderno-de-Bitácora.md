@@ -2,8 +2,8 @@
 
 ## 2018/04/13
 
-- Arreglado https://github.com/asrob-uc3m/yarp-devices/issues/7 "Some devices are broken"
-- Arreglado https://github.com/asrob-uc3m/yarp-devices/issues/2 "CMake find_package for certain devices: libserial, wiringpi..."
+- Arreglado "Some devices are broken" (https://github.com/asrob-uc3m/yarp-devices/issues/7)
+- Arreglado "CMake find_package for certain devices: libserial, wiringpi..." (https://github.com/asrob-uc3m/yarp-devices/issues/2)
 
 ## 2018/04/06
 
