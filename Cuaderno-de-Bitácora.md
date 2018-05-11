@@ -1,5 +1,9 @@
 # 2018
 
+## 2018/05/11
+
+- Muchas mejoras en documentación, como todo lo hecho en https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/5
+
 ## 2018/04/13
 
 - Arreglado "Some devices are broken" (https://github.com/asrob-uc3m/yarp-devices/issues/7)
