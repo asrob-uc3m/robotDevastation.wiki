@@ -2,8 +2,8 @@
 
 ## 2018/05/11
 
-- Muchas mejoras en documentación, como todo lo hecho en https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/5 (doc robotDevastation -> robotDevastation-developer-manual/issues/5) y https://github.com/asrob-uc3m/robotDevastation/issues/131 (Towards abandoning http://asrob.uc3m.es/index.php/Robot_Devastation -> hacia web http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
-- Pequeños cambios para no depender tanto de YARP, como https://github.com/asrob-uc3m/robotDevastation/issues/129 donde introducimos nuestra macro VOCAB.
+- Muchas mejoras en documentación, como todo lo hecho en [robotDevastation-developer-manual#5](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/5) (doc robotDevastation -> robotDevastation-developer-manual/issues/5) y [robotDevastation#131](https://github.com/asrob-uc3m/robotDevastation/issues/131) (Towards abandoning http://asrob.uc3m.es/index.php/Robot_Devastation -> hacia [web](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html)).
+- Pequeños cambios para no depender tanto de YARP, como [robotDevastation#129](https://github.com/asrob-uc3m/robotDevastation/issues/129) donde introducimos nuestra macro VOCAB.
 
 ## 2018/04/13
 
