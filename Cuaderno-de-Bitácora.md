@@ -1,3 +1,5 @@
+Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
+
 # 2018
 
 ## 2018/05/11
