@@ -4,7 +4,7 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 
 ## 2018/05/17
 - Movido porcentajes progreso manuales de antigua página wiki a cada manual.
-- Homogeneidad entre enlaces de página web, repositorio principal, y doxygen de repositorio principal.
+- Homogeneidad entre enlaces de [página web](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html), [repositorio principal](https://github.com/asrob-uc3m/robotDevastation), y [doxygen de repositorio principal](http://asrob.uc3m.es/rddoc/index.html).
 
 ## 2018/05/11
 - Muchas mejoras en documentación, como todo lo hecho en [robotDevastation-developer-manual#5](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/5) (doc robotDevastation -> robotDevastation-developer-manual/issues/5) y [robotDevastation#131](https://github.com/asrob-uc3m/robotDevastation/issues/131) (Towards abandoning http://asrob.uc3m.es/index.php/Robot_Devastation -> hacia [web](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html)).
