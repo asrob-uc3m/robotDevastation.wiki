@@ -2,6 +2,9 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 
 # 2018
 
+## 2018/05/31
+- Se enlaza [manual de usuario](https://github.com/asrob-uc3m/robotdevastation-user-manual) con [robotDevastation-robots](https://github.com/asrob-uc3m/robotDevastation-robots) por primera vez, para ir documentando la fabricación y el ensamblaje de cada robot empezando por el más sencillo (o el primero mencionado, Laser Tower Of Death).
+
 ## 2018/05/17
 - Movido porcentajes progreso manuales de antigua página wiki a cada manual.
 - Homogeneidad entre enlaces de [página web](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html), [repositorio principal](https://github.com/asrob-uc3m/robotDevastation), y [doxygen de repositorio principal](http://asrob.uc3m.es/rddoc/index.html). Inclusión además de enlaces a repositorios del [simulador de Robot Devastation](https://github.com/asrob-uc3m/robotDevastation-simulator).
