@@ -2,7 +2,7 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 
 # 2018
 
-## 2018/06/15
+## 2018/06/29
 - Documentado uso de simulador en manual de usuario ([robotDevastation-user-manual#7](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/7)).
 
 ## 2018/06/15
