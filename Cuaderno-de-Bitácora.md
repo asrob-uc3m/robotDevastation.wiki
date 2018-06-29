@@ -3,6 +3,9 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 # 2018
 
 ## 2018/06/15
+- Documentado uso de simulador en manual de usuario ([robotDevastation-user-manual#7](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/7)).
+
+## 2018/06/15
 - Creados nuevos repositorios para los robots: RD1, RD2, LTOD, RDA (https://github.com/asrob-uc3m/rd1 https://github.com/asrob-uc3m/rd2 https://github.com/asrob-uc3m/laser-tower-of-death https://github.com/asrob-uc3m/rd-ambassador)
 
 ## 2018/06/15
