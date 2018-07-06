@@ -2,6 +2,9 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 
 # 2018
 
+## 2018/07/06
+- Reestructuración de la estructura de carpetas del manual de desarrollador ([robotDevastation-developer-manual#11](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/11)).
+
 ## 2018/06/29
 - Documentado uso de simulador en manual de usuario ([robotDevastation-user-manual#7](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/7)).
 - Limpieza y avances en manual de desarollador (p.ej. [robotDevastation-developer-manual#8](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/8))
