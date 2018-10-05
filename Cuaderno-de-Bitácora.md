@@ -1,6 +1,6 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
-# 2018/10/05
+## 2018/10/05
 - Ampliación de [main-developer-tools.md](https://github.com/roboticslab-uc3m/developer-manual/blob/master/main-developer-tools.md) incluyendo link a tutorial de Bash.
 - Usar elementos básicos de Bash.
 - Crear y compilar un "Hello world" en C/C++ vía CMake.
