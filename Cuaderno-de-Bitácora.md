@@ -1,6 +1,14 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
-# 2018
+# 2018/10/05
+- Ampliación de [main-developer-tools.md](https://github.com/roboticslab-uc3m/developer-manual/blob/master/main-developer-tools.md) incluyendo link a tutorial de Bash.
+- Usar elementos básicos de Bash.
+- Crear y compilar un "Hello world" en C/C++ vía CMake.
+- Lectura no exhaustiva de los tutoriales de control de versiones y git.
+
+## 2018/09/28
+- Creación de particiones e instalación de Ubuntu 16.04 en 2 portátiles con éxito (dual boot selection). Instalación de robotDevastation y sus dependencias.
+- Seguimos el [manual de usuario](https://github.com/asrob-uc3m/robotDevastation-user-manual) en portátiles con instalación de Ubuntu sobre partición.
 
 ## 2018/09/21
 - Seguimos el [manual de usuario](https://github.com/asrob-uc3m/robotDevastation-user-manual) en algunos PCs hasta llegar a lanzar `robotDevastation` con distintos parámetros.
