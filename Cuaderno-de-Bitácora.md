@@ -1,5 +1,10 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/10/10
+- Desfragmentación de disco duro como paso previo a la creación de una partición de Linux.
+- Enlazar un programa de C++ vía CMake.
+- Ejemplo de los tutoriales de YARP para abrir un puerto, transformar un mensaje y reenviarlo.
+
 ## 2018/10/05
 - Ampliación de [main-developer-tools.md](https://github.com/roboticslab-uc3m/developer-manual/blob/master/main-developer-tools.md) incluyendo link a tutorial de Bash.
 - Usar elementos básicos de Bash.
