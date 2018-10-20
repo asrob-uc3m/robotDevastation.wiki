@@ -1,5 +1,10 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/10/19
+- Lectura del tutorial para Bash, dando lugar a sugerencias para su mejora ([tutoriales#19](https://github.com/asrob-uc3m/tutoriales/issues/19)).
+- Prueba de comunicación (recepción de imágenes de la cámara) y control del robot rd2 desde dos equipos diferentes, también operando con el robot real y un cliente *fake* en otro equipo en la misma partida. Se han observado algunos errores en el cliente del juego ([robotDevastation#140](https://github.com/asrob-uc3m/robotDevastation/issues/140), [robotDevastation#141](https://github.com/asrob-uc3m/robotDevastation/issues/141)), así como la necesidad de actualizar el software a bordo del robot ([rd2#1](https://github.com/asrob-uc3m/rd2/issues/1)).
+- Instalación de software de simulación junto con la capacidad de renderizado offscreen en GPU de NVIDIA ([roboticslab-uc3m/openrave-yarp-plugins#48](https://github.com/roboticslab-uc3m/openrave-yarp-plugins/issues/48)). Será retomada en la próxima sesión al notar que no es posible arrancar el visor de OpenRAVE.
+
 ## 2018/10/10
 - Desfragmentación de disco duro como paso previo a la creación de una partición de Linux.
 - Enlazar un programa de C++ vía CMake.
