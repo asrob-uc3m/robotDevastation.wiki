@@ -1,5 +1,11 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/10/26
+- Revisión del tutorial de C++ de cplusplus.com ([link](http://www.cplusplus.com/doc/tutorial/)), introducción a los principios de programación orientada a objetos.
+- Se completó la instalación de OpenRAVE en el portatil de uno de los asistentes; control de movimiento y cámara en el entorno [robotDevastation-simulator](https://github.com/asrob-uc3m/robotDevastation-simulator).
+- Lectura del manual para desarrolladores, [robotDevastation-developer-manual](https://github.com/asrob-uc3m/robotDevastation-developer-manual).
+- Profundización en el manejo del entorno simulado así como de los controladores articulares/cartesianos de YARP (controlboard interfaces) y roboticslab-uc3m (ICartesianControl) sobre un modelo de robot real, discusiones acerca de la implementación de un solver.
+
 ## 2018/10/19
 - Lectura del tutorial para Bash, dando lugar a sugerencias para su mejora ([tutoriales#19](https://github.com/asrob-uc3m/tutoriales/issues/19)).
 - Prueba de comunicación (recepción de imágenes de la cámara) y control del robot rd2 desde dos equipos diferentes, también operando con el robot real y un cliente *fake* en otro equipo en la misma partida. Se han observado algunos errores en el cliente del juego ([robotDevastation#140](https://github.com/asrob-uc3m/robotDevastation/issues/140), [robotDevastation#141](https://github.com/asrob-uc3m/robotDevastation/issues/141)), así como la necesidad de actualizar el software a bordo del robot ([rd2#1](https://github.com/asrob-uc3m/rd2/issues/1)).
