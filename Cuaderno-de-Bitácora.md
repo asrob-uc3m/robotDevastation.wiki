@@ -1,6 +1,6 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
-# 2018/10/31
+## 2018/10/31
 - Revisión del tutorial de C++ de cplusplus.com (cont.): constructores por defecto, sobrecarga de constructores y operadores.
 - Instalación de CMake 3.5 en a RasPi de RD2 (reemplaza CMake 2.8.9), compilación al 30% de YARP 2.3.72.1.
 
