@@ -1,10 +1,15 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+# 2018/10/31
+- Revisión del tutorial de C++ de cplusplus.com (cont.): constructores por defecto, sobrecarga de constructores y operadores.
+- Instalación de CMake 3.5 en a RasPi de RD2 (reemplaza CMake 2.8.9), compilación al 30% de YARP 2.3.72.1.
+
 ## 2018/10/26
 - Revisión del tutorial de C++ de cplusplus.com ([link](http://www.cplusplus.com/doc/tutorial/)), introducción a los principios de programación orientada a objetos.
 - Se completó la instalación de OpenRAVE en el portatil de uno de los asistentes; control de movimiento y cámara en el entorno [robotDevastation-simulator](https://github.com/asrob-uc3m/robotDevastation-simulator).
 - Lectura del manual para desarrolladores, [robotDevastation-developer-manual](https://github.com/asrob-uc3m/robotDevastation-developer-manual).
 - Profundización en el manejo del entorno simulado así como de los controladores articulares/cartesianos de YARP (controlboard interfaces) y roboticslab-uc3m (ICartesianControl) sobre un modelo de robot real, discusiones acerca de la implementación de un solver.
+- Compilación de CMake 3.5 en la RasPi de RD2.
 
 ## 2018/10/19
 - Lectura del tutorial para Bash, dando lugar a sugerencias para su mejora ([tutoriales#19](https://github.com/asrob-uc3m/tutoriales/issues/19)).
