@@ -1,8 +1,14 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/11/07
+- Revisión del tutorial de C++ de cplusplus.com (cont.): herencia y niveles de acceso.
+- Vino una persona del GUL, hicimos un breve repaso de lo que se hace en nuestro grupo.
+- Compilación e instalación de YARP 2.3.72.1 y lo último de [robotDevastation-robots](https://github.com/asrob-uc3m/robotDevastation-robots) y [yarp-devices](https://github.com/asrob-uc3m/yarp-devices) en la RasPi de RD2 ([resumen](https://github.com/asrob-uc3m/rd2/issues/1#issuecomment-436768656)).
+- Sendos errores al lanzar el control de los motores y la adquisición de la cámara han dado lugar a sus respectivas issues: [rd2#2](https://github.com/asrob-uc3m/rd2/issues/2), [rd2#3](https://github.com/asrob-uc3m/rd2/issues/3).
+
 ## 2018/10/31
 - Revisión del tutorial de C++ de cplusplus.com (cont.): constructores por defecto, sobrecarga de constructores y operadores.
-- Instalación de CMake 3.5 en a RasPi de RD2 (reemplaza CMake 2.8.9), compilación al 30% de YARP 2.3.72.1.
+- Instalación de CMake 3.5.2 en la RasPi de RD2 (reemplaza CMake 2.8.9), compilación al 30% de YARP 2.3.72.1.
 
 ## 2018/10/26
 - Revisión del tutorial de C++ de cplusplus.com ([link](http://www.cplusplus.com/doc/tutorial/)), introducción a los principios de programación orientada a objetos.
