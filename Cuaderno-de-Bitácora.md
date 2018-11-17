@@ -1,5 +1,10 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/11/16
+- Practicando con los comandos básicos de Git para clonar un repositorio, añadir un remoto, crear ramas y cambiar entre ellas, crear commits y subirlos, abrir y administrar issues y PRs en GitHub.
+- Se ha corregido una regresión en el código de la Torreta Láser de la Muerte, mejorando a continuación el modo en que los motores procesan los incrementos en ángulo ([yarp-devices#19](https://github.com/asrob-uc3m/yarp-devices/issues/19), [yarp-devices#20](https://github.com/asrob-uc3m/yarp-devices/issues/20)).
+- Uso de la cámara dual de la Torreta Láser ([laser-tower-of-death#1](https://github.com/asrob-uc3m/laser-tower-of-death/issues/1#issuecomment-439606784)).
+
 ## 2018/11/07
 - Revisión del tutorial de C++ de cplusplus.com (cont.): herencia y niveles de acceso.
 - Vino una persona del GUL, hicimos un breve repaso de lo que se hace en nuestro grupo.
