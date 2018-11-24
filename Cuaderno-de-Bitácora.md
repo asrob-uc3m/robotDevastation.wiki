@@ -2,6 +2,9 @@ Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.git
 
 ## 2018/11/23
 - Se documentó la configuración de motores y cámara en robots de tipo Raspi ([robotDevastation-developer-manual#12](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/12)).
+- Se consiguió arrancar el control de los motores ([rd2#3](https://github.com/asrob-uc3m/rd2/issues/3)) y la adquisición de imágenes de la cámara ([rd2#2](https://github.com/asrob-uc3m/rd2/issues/2)) en el robot RD2 sobre la nueva base de código, de modo que consideramos que este robot vuelve a estar operativo tras la reciente actualización del software ([rd2#1](https://github.com/asrob-uc3m/rd2/issues/1#issuecomment-441367317)).
+- Desguace controlado de la Torreta Láser de la Muerte con el objetivo de reemplazar el servo de menor tamaño ([laser-tower-of-death#1](https://github.com/asrob-uc3m/laser-tower-of-death/issues/1#issuecomment-441367894)).
+- Practicando C++ sobre los tutoriales de YARP.
 
 ## 2018/11/16
 - Practicando con los comandos básicos de Git para clonar un repositorio, añadir un remoto, crear ramas y cambiar entre ellas, crear commits y subirlos, abrir y administrar issues y PRs en GitHub.
