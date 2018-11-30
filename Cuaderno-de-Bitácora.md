@@ -1,5 +1,10 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2018/11/29-30
+- Probado nuevo servo para reemplazar el antiguo en los movimientos de tipo *pan* en la Torreta Láser, además de emplear una Freaduino. Funciona satisfactoriamente, se ha observado que es necesario un cambio mínimo en el device de YARP ([yarp-devices#21](https://github.com/asrob-uc3m/yarp-devices/issues/21)).
+- Se ha conseguido lanzar ambas cámaras de la MINORU a plena resolución y 15 fps, llegando a realizar algunas pruebas con detección de movimiento y mapas de disparidad ([laser-tower-of-death#1](https://github.com/asrob-uc3m/laser-tower-of-death/issues/1)).
+- Una vez ejecutado el cliente del juego sobre el RD2 tras la reciente actualización de su software, una issue ha desaparecido ([robotDevastation#140](https://github.com/asrob-uc3m/robotDevastation/issues/140)) mientras otra persiste ([robotDevastation#141](https://github.com/asrob-uc3m/robotDevastation/issues/141)).
+
 ## 2018/11/23
 - Se documentó la configuración de motores y cámara en robots de tipo Raspi ([robotDevastation-developer-manual#12](https://github.com/asrob-uc3m/robotDevastation-developer-manual/issues/12)).
 - Se consiguió arrancar el control de los motores ([rd2#3](https://github.com/asrob-uc3m/rd2/issues/3)) y la adquisición de imágenes de la cámara ([rd2#2](https://github.com/asrob-uc3m/rd2/issues/2)) en el robot RD2 sobre la nueva base de código, de modo que consideramos que este robot vuelve a estar operativo tras la reciente actualización del software ([rd2#1](https://github.com/asrob-uc3m/rd2/issues/1#issuecomment-441367317)).
