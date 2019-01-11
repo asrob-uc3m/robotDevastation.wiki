@@ -1,5 +1,8 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/01/11
+- Actualización del kanban https://github.com/orgs/asrob-uc3m/projects/1 a [questions-and-answers/74](https://github.com/roboticslab-uc3m/questions-and-answers/issues/74).
+
 ## 2018/11/29-30
 - Probado nuevo servo para reemplazar el antiguo en los movimientos de tipo *pan* en la Torreta Láser, además de emplear una Freaduino. Funciona satisfactoriamente, se ha observado que es necesario un cambio mínimo en el device de YARP ([yarp-devices#21](https://github.com/asrob-uc3m/yarp-devices/issues/21)).
 - Se ha conseguido lanzar ambas cámaras de la MINORU a plena resolución y 15 fps, llegando a realizar algunas pruebas con detección de movimiento y mapas de disparidad ([laser-tower-of-death#1](https://github.com/asrob-uc3m/laser-tower-of-death/issues/1)).
