@@ -1,5 +1,8 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/01/18
+- Research on DarkNet.
+
 ## 2019/01/11
 - Actualización del kanban https://github.com/orgs/asrob-uc3m/projects/1 a [questions-and-answers#74](https://github.com/roboticslab-uc3m/questions-and-answers/issues/74).
 - Comprobación y cierre de [robotDevastation-user-manual#3](https://github.com/asrob-uc3m/robotDevastation-user-manual/issues/3) (user manual está en inglés y español).
