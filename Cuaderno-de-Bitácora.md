@@ -1,5 +1,8 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/03/13
+- Research se ha convertido en [Playground](https://github.com/asrob-uc3m/robotDevastation-playground).
+
 ## 2019/02/27
 - Research on DarkNet se ha convertido en Research on TensorFlow.
 
