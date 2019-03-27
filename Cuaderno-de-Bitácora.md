@@ -1,5 +1,8 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/03/27
+- Mejoras de documentación en https://github.com/asrob-uc3m/robotDevastation-developer-manual respecto a Raspi (periféricos, configuración...).
+
 ## 2019/03/13
 - Research se ha convertido en [Playground](https://github.com/asrob-uc3m/robotDevastation-playground).
 
