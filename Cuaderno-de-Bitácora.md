@@ -1,5 +1,10 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/04/03
+- Pruebas con Raspian 9 sobre Raspi 3B+ ([Decrease video transmission latency](https://github.com/asrob-uc3m/robotDevastation-playground/issues/13#issuecomment-479609907))
+- Avances en documentación del estado de RD1 / RD2 / RD Ambassador
+- Research on DarkNet se ha convertido en Research on TensorRT
+
 ## 2019/03/27
 - Mejoras de documentación en https://github.com/asrob-uc3m/robotDevastation-developer-manual respecto a Raspi (periféricos, configuración...).
 
