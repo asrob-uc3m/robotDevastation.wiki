@@ -1,5 +1,12 @@
 Bienvenido al Cuaderno de Bitácora de [Robot Devastation](http://asrob-uc3m.github.io/workgroups/2017-05-28-robot-devastation.html).
 
+## 2019/05/07
+- Creación de punto de acceso sobre Raspi como propuesto en [robotDevastation-robots#8](https://github.com/asrob-uc3m/robotDevastation-robots/issues/8), siguiendo [este tutorial](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md).
+- Probado parche de reunión anterior sobre Raspi 3B+, conectando correctamente gracias al comando `pinout`.
+
+## 2019/04/30
+- Aplicado [parche](https://github.com/asrob-uc3m/yarp-devices/commit/7c43037ce049f508e238099604e12142f45df922) para que `RaspiOnePwmMotorController` funcione sobre versiones de Raspi superiores a la 1.
+
 ## 2019/04/03
 - Pruebas con Raspian 9 sobre Raspi 3B+ ([Decrease video transmission latency](https://github.com/asrob-uc3m/robotDevastation-playground/issues/13#issuecomment-479609907))
 - Avances en documentación del estado de RD1 / RD2 / RD Ambassador
